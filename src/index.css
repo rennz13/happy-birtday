@@ -1,0 +1,10 @@
+﻿:root {
+  font-family: "Trebuchet MS", sans-serif;
+  color: #54334e;
+  background: #fcf0fa;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button { font: inherit; }
